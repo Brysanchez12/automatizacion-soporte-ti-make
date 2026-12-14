@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - tickets-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  tickets-data:

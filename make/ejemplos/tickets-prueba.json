@@ -1,0 +1,37 @@
+[
+  {
+    "name": "María Torres",
+    "email": "maria.torres@empresa.com",
+    "department": "Facturación",
+    "subject": "Sistema de facturación caído",
+    "description": "El sistema de facturación no funciona desde las 10:00, nadie en el área puede emitir facturas. Equipo PC-1042."
+  },
+  {
+    "name": "Carlos Mendoza",
+    "email": "carlos.mendoza@empresa.com",
+    "department": "Ventas",
+    "subject": "Usuario bloqueado",
+    "description": "Mi usuario se bloqueó al cambiar la contraseña y tengo una reunión con un cliente. Ext. 2045"
+  },
+  {
+    "name": "Andrea Vera",
+    "email": "andrea.vera@empresa.com",
+    "department": "Contabilidad",
+    "subject": "Impresora con atasco",
+    "description": "La impresora IMP-031 del segundo piso tiene un atasco de papel."
+  },
+  {
+    "name": "José Pincay",
+    "email": "jose.pincay@empresa.com",
+    "department": "Bodega",
+    "subject": "Internet lento",
+    "description": "La conexión WiFi de bodega está muy lenta. La IP de mi equipo es 192.168.20.14."
+  },
+  {
+    "name": "Lucía Bravo",
+    "email": "lucia.bravo@empresa.com",
+    "department": "Talento Humano",
+    "subject": "Instalar programa",
+    "description": "Cuando puedan, solicito instalar Adobe Reader en la LAP-207. No es urgente."
+  }
+]

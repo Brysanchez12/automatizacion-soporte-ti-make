@@ -1,0 +1,21 @@
+{
+    "date": "2026-12-14",
+    "created": 6,
+    "resolved": 1,
+    "open_total": 5,
+    "by_priority": {
+        "Crítica": 2,
+        "Alta": 1,
+        "Media": 2,
+        "Baja": 1
+    },
+    "by_category": {
+        "Software": 3,
+        "Accesos y cuentas": 1,
+        "Impresoras": 1,
+        "Red e Internet": 1
+    },
+    "avg_resolution_hours": 0.0,
+    "overdue": [],
+    "text": "📊 Resumen de Soporte TI · 14/12/2026\nTickets nuevos: 6 · Resueltos: 1 · Abiertos en total: 5\nPor prioridad: Crítica 2 · Alta 1 · Media 2 · Baja 1\nPor categoría: Software 3 · Accesos y cuentas 1 · Impresoras 1 · Red e Internet 1\nTiempo promedio de resolución: 0.0 h"
+}

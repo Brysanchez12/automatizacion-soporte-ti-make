@@ -1,0 +1,15 @@
+{
+    "code": "TI-2026-0001",
+    "category": "Software",
+    "priority": "Crítica",
+    "sla_hours": 2,
+    "created_local": "14/12/2026 13:24",
+    "due_local": "14/12/2026 15:24",
+    "notify_team": true,
+    "reasons": "Categoría por 1 palabra(s) clave; Afecta a un servicio crítico o a varias personas",
+    "assets": "PC-1042",
+    "ips": "",
+    "extension": "",
+    "requester_reply": "Hola María:\n\nRecibimos tu solicitud \"Sistema de facturación caído\" y la registramos con el código TI-2026-0001.\nCategoría: Software · Prioridad: Crítica\nTiempo de atención estimado: hasta 14/12/2026 15:24.\n\nSi necesitas agregar información, responde a este correo indicando el código del ticket.\n\nEquipo de Soporte TI",
+    "team_message": "🔴 Ticket TI-2026-0001 · Crítica\nSistema de facturación caído\nMaría Torres (Facturación) · Software\nEquipos: PC-1042\nAtender antes de: 14/12/2026 15:24"
+}
